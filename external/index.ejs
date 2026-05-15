@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            user-select: none;
+        }
+        body{
+            overflow-x: hidden;
+        }
+        .navbar{
+            width: 100%;
+            height: 100px;
+            display: flex;
+            position: relative;
+            display: flex;
+            /* background-color: red; */
+            align-items: center;
+            justify-content: space-between;
+            box-shadow: 0 0 3px black;
+
+        }
+        .logo{
+            height: 100%;
+            display: flex;
+            align-items: center;
+            
+        }
+        .logo img{
+            height: 80%;
+            margin: 10px;
+        }
+        .logo h1{
+            margin-left: 20px;
+            font-family: sans-serif;
+        }
+        .menu{
+            font-size: 80px;
+            margin-right: 40px;
+        }
+        .container{
+            height: 550px;
+            width: 100vw;
+            background-color: gray;
+            overflow: hidden;
+            position: relative;
+        }
+        .list{
+            display: flex;
+            height: 100%;
+            width:100%;
+
+            
+        }
+        
+       .list img{
+            height: 100%;
+            width: 100%;
+            object-fit:fill;
+            
+        }
+        .nevigate{
+            position: absolute;
+            top:250px;
+            display: flex;
+            width: 100%;
+            justify-content: space-between;
+            
+        }
+        .prev{
+            height: 70px;
+            width: 70px;
+            background-color: rgba(255, 255, 255, 0.349);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 30px;
+            border: 1.5px solid white;
+            border-radius: 50%;
+            margin-left: 20px;
+            color: black;
+            font-weight: bolder;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .next{
+            height: 70px;
+            width: 70px;
+            background-color: rgba(255, 255, 255, 0.349);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 30px;
+            border: 1.5px solid white;
+            border-radius: 50%;
+            margin-left: 20px;
+            margin-right: 20px;
+            color: black;
+            font-weight: bolder;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .prev:hover{
+            box-shadow: 0 0 15px black;
+        }
+        .next:hover{
+            box-shadow: 0 0 15px black;
+        }
+        .smenu{
+            display: flex;
+            position: absolute;
+            /* height: 400px; */
+            height: 100vh;
+            width:330px;
+            background-color: rgb(190, 190, 190);
+            right:-330px;
+            z-index: 1;
+            color: black;
+            top:0px;
+            flex-direction: column;
+            
+        }
+        .active{
+            animation: come 1s linear forwards;
+        }
+        .inactive{
+            animation: go 1s linear forwards;
+        }
+        @keyframes come{
+            0%{
+                right:-330px;
+            }
+            100%{
+                right: 0px;
+            }
+        }
+        @keyframes go{
+            0%{
+                right:0px;
+            }
+            100%{
+                right: -330px;
+            }
+        }
+
+        .smenu a{
+            display: flex;
+            color: black;
+            z-index: 5;
+            text-decoration: none;
+            width: 100%;
+            padding: 20px;
+            font-family: sans-serif;
+            font-size: 22px;
+            
+
+        }
+        .smenu a:hover{
+            background-color: rgb(116, 116, 116);
+            color: white;
+        }
+        .m1{
+            height: 50px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div class="navbar">
+        <div class="logo">
+            <img src="images/IMG_4847-1024x576.jpg" alt="">
+            <h1>Uttar Pradesh Transport</h1>
+        </div>
+        <div class="menu"><img class="m1" src="images/images.png" alt=""></div>
+       
+    </div>
+
+    <div class="container">
+        <div class="list">
+            <img id="slider-image" src="" alt="">
+        </div>
+        <div class="nevigate">
+            <div class="prev" onclick="prevImg()"><</div>
+            <div class="next" onclick="nextImg()">></div>
+        </div>
+    </div>
+
+    <div class="line">
+        
+    </div>
+     <div class="smenu">
+            
+                <a href="">Customer Login</a>
+                <a href="">Traffic Police Login</a>
+                <a href="">Admin Login</a>
+            
+        </div>
+
+    <script>
+        const images=[
+        "EPRS-AaG-751474-Outcome-2023-G20-summit-FINAL.webp",
+        "image001CHJU.jpg",
+        "7d6672471a912772a7254bf187984cdc.webp",
+        "rto_offices_in_noida_4ca08e8618.png",
+        "national-emblem-of-india.png"
+        ];
+        let currentIndex=0;
+
+        const sliderImg=document.getElementById("slider-image");
+        function showImage(index){
+            sliderImg.src= "images/"+images[index];
+        };
+
+        function nextImg(){
+            currentIndex++;
+            if(currentIndex+1 >images.length){
+                currentIndex=0;
+            }
+            showImage(currentIndex);
+        }
+
+        function prevImg(){
+            currentIndex--;
+            if(currentIndex<0){
+                currentIndex=images.length-1;
+            }
+            showImage(currentIndex);
+        }
+
+        showImage(currentIndex);
+
+        setInterval(()=>{
+            nextImg();
+        },2500);
+
+        const smenu=document.querySelector(".smenu");
+
+        document.querySelector(".m1").addEventListener("mouseover",()=>{
+            smenu.classList.remove("inactive");
+            smenu.classList.add("active");
+        });
+        document.querySelector(".m1").addEventListener("click",()=>{
+            smenu.classList.remove("inactive");
+            smenu.classList.add("active");
+        });
+        smenu.addEventListener("mouseleave",()=>{
+            smenu.classList.remove("active");
+            smenu.classList.add("inactive");
+        })
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            user-select: none;
+        }
+        body{
+            overflow-x: hidden;
+            background-color: rgb(238, 238, 238);
+        }
+        .navbar{
+            width: 100%;
+            height: 100px;
+            display: flex;
+            position: relative;
+            display: flex;
+            /* background-color: red; */
+            align-items: center;
+            justify-content: space-between;
+            box-shadow: 0 0 3px black;
+            background-color: white;
+
+        }
+        .logo{
+            height: 100%;
+            display: flex;
+            align-items: center;
+            
+        }
+        .logo img{
+            height: 80%;
+            margin: 10px;
+        }
+        .logo h1{
+            margin-left: 20px;
+            font-family: sans-serif;
+        }
+        .menu{
+            font-size: 22px;
+            margin-right: 40px;
+            font-family: sans-serif;
+            border: 3px solid black;
+            padding: 9px 14px;
+            border-radius: 30px;
+            cursor: pointer;
+            text-decoration: none;
+            color: black;
+        }
+        .menu:hover{
+            background-color: black;
+            color:white;
+        }
+        .line{
+            width:100vw;
+            background-color: rgb(255, 166, 0);
+            height: 40px;
+            position: relative;
+            overflow: hidden;
+
+
+        }
+        .line h3{
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            /* background-color: red; */
+            width:440px;
+            font-size: 22px;
+            animation: slide 10s linear infinite;
+            position: absolute;
+        }
+        @keyframes slide{
+            0%{
+                right: -440px;
+            }
+            100%{
+                right:100%;
+            }
+        }
+        .wel{
+            width: 100%;
+            display: flex;
+            
+            padding-top: 30px;
+            padding-left: 55px;
+            box-sizing: border-box;
+            background-color: white;
+        }
+        .wel h1{
+            font-family: sans-serif;
+        }
+        .engine{
+            width:100%;
+            display: flex;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+
+            padding-left: 50px;
+            box-sizing: border-box;
+            background-color: white;
+
+        }
+        .engine a{
+            border:1.5px solid black;
+            
+            border-radius: 24px;
+            text-decoration: none;
+            color:black;
+            font-family: sans-serif;
+            font-size: 21px;
+            margin: 7px;
+            padding: 9px 14px ;
+            
+        }
+        #or{
+            background-color: rgb(255, 123, 0);
+            color: white;
+            
+        }
+        .alls{
+            /* display: flex;
+            width:88%;
+            background-color: gray;
+            flex-direction: column;
+            margin: 5px auto;
+            padding: 30px;
+            border-radius: 11px;
+            border:4px solid rgb(83, 31, 0); */
+
+             display: flex;
+            width:85%;
+            background-color: rgb(252, 252, 252);
+            flex-direction: column;
+            margin: 7px auto;
+            padding: 45px;
+            border-radius: 11px;
+            box-shadow: 0 0 15px 0.1px rgba(143, 143, 143, 0.815);
+            font-family: sans-serif;
+            font-size: 15px;
+            margin-bottom: 30px;
+            margin-top: 30px;
+            
+        }
+        .sec{
+            /* display: flex;
+            align-items: center;
+            width: 100%;
+            border: 2px solid black; */
+              display: flex;
+            align-items: center;
+            width: 100%;
+            box-shadow: 0 0 6px 0.6px gray;
+            border-radius: 5px;
+            margin:5px;
+            background-color: rgb(255, 255, 255);
+            
+        }
+         #secm{
+            display: flex;
+            align-items: center;
+            width: 100%;
+            box-shadow: none;
+            border-radius: 5px;
+            margin:5px;
+            background-color: rgb(255, 255, 255);
+            border-bottom: 4px solid rgb(255, 38, 0);
+            margin-bottom: 12px;
+            
+        }
+        .p{
+            width: 60%;
+            font-size: 22px;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            /* border-right: 2px solid black; */
+            padding: 8px;
+        }
+        .p1{
+            width: 40%;
+            font-size: 30px;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            border-right: 2px solid black;
+            padding: 8px;
+        }
+        .sect2{
+            padding-right: 60px;
+        }
+        #Ye{
+            /* color: rgb(179, 146, 0); */
+            /* border: 1.5px solid rgb(170, 170, 0); */
+            /* background-color: rgba(255, 255, 0, 0.438); */
+            /* border-radius: 4px; */
+            padding: 3px;
+            /* text-align: center; */
+        }
+        #Ye img{
+            height: 20px;
+        }
+        #gr{
+            /* color: rgb(22, 170, 22); */
+             border: 1.5px solid rgb(14, 116, 10);
+            background-color: rgba(30, 187, 24, 0.438);
+            border-radius: 4px;
+            padding: 3px;
+            text-align: center;
+        }
+        #re{
+            /* color: rgb(223, 0, 0); */
+             border: 1.5px solid rgb(163, 0, 0);
+            background-color: rgba(255, 94, 0, 0.438);
+            border-radius: 4px;
+            padding: 3px;
+            text-align: center;
+        }
+        .p2{
+            width: 60%;
+            font-size: 22px;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            /* border-right: 2px solid black; */
+            padding: 8px;
+            color: rgb(78, 78, 78);
+        }
+        
+        
+        
+    </style>
+</head>
+<body>
+    <div class="navbar">
+        <div class="logo">
+            <img src="/images/IMG_4847-1024x576.jpg" alt="">
+            <h1>Uttar Pradesh Transport</h1>
+        </div>
+        <!-- <div class="menu">Logout</div> -->
+        <a href="/user/logout" class="menu">Logout</a>
+       
+    </div>
+
+   
+
+    <div class="line">
+        <h3>Ministry of Road Transport and Highways</h3>
+    </div>
+    <div class="wel">
+        <h1>Welcome <%=user.name%></h1>
+    </div>
+    
+    <div class="engine">
+        <div class="sect">
+            <a href="" >Home</a>
+            <a href=""id="or">RC</a>
+            <a href="">Notice</a>
+        </div>
+        <div class="sect2">
+            <a href="/user/apply_Rc">Apply RC</a>
+        </div>
+        
+    </div>
+    <div class="alls">
+        <div class="sec" id="secm">
+            <div class="p">Vehicle</div>
+            <div class="p">Date</div>
+            <div class="p">Status</div>
+        </div>
+        <%   if(user.vehicle.length >0){ %>
+            <%  user.vehicle.forEach(function(V){   %>
+                 <div class="sec">
+            <div class="p"><%=V.Vmodel%></div>
+            <div class="p"><%=V.date%></div>
+            <div class="p">
+                <% if(V.status==0){%>
+                 <p id="Ye"> <img src="/images/pendingimg.png" alt="">Requested</p>
+                <% }else if(V.status==1){%>
+                 <p id="Ye"><img src="/images/acceptimg.png" alt="">Approved</p>
+               <% }else if(V.status==2){%>
+                 <p id="Ye"><img src="/images/rejectimg.png" alt="">Rejected</p>
+                <%}%>
+            </div>
+        </div>
+
+              <%    }) %>
+            
+             
+        <%    }else{%>
+            <p class="p2">No Vehicle Found</p>
+        <%    }  %>
+        <%     %>
+      
+        
+    </div>
+     
+
+    <script>
+      
+
+    </script>
+</body>
+</html>

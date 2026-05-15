@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        body{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+        }
+        form{
+            display: flex;
+            flex-direction: column;
+            height: 440px;
+            /* background-color: rgb(158, 158, 158); */
+            width: 400px;
+            justify-content: center;
+            font-family: sans-serif;
+            padding: 20px;
+            border-radius: 7px;
+             border: 1.5px solid rgb(104, 104, 104);
+        }
+        input{
+            padding: 10px;
+            border: 1.5px solid rgb(104, 104, 104);
+            outline: none;
+            font-size: 17px;
+            margin: 7px;
+            border-radius: 10px;
+        }
+        h3{
+            margin-top: 6px;
+            margin-left: 10px;
+        }
+        a{
+            width: 93%;
+            height: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            background-color: black;
+            color: white;
+            margin: 0 auto;
+            padding: 8px;
+            border-radius: 10px;
+            margin-top: 5px;
+            
+        }
+        .sub{
+            background-color: black;
+            color: white;
+            cursor: pointer;
+        }
+        p{
+            color: rgb(95, 95, 95);
+            margin-left: 9px;
+        }
+        h2{
+            margin-left: 9px;
+        }
+        .down{
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <form action="/user/create" method="post">
+        <h2>Create account</h2>
+        <p class="down">Enter your Details below to Create your account</p>
+        <h3>Name</h3>
+        <input type="text" name="name" id="" required>
+        <h3>Address</h3>
+        <input type="text" name="address" id=""required>
+        <h3>Email</h3>
+        <input type="email" name="email" id="" placeholder="m@example.com" required>
+        <h3>Password</h3>
+        <input type="password" name="password" id="" required>
+       
+        <input class="sub" type="submit" value="Create Account">
+    </form>
+    
+</body>
+</html>

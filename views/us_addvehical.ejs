@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            user-select: none;
+            box-sizing: border-box;
+        }
+        body{
+            overflow-x: hidden;
+            background-color: rgb(238, 238, 238);
+        }
+        .navbar{
+            width: 100%;
+            height: 100px;
+            display: flex;
+            position: relative;
+            display: flex;
+            /* background-color: red; */
+            align-items: center;
+            justify-content: space-between;
+            box-shadow: 0 0 3px black;
+            background-color: white;
+
+        }
+        .logo{
+            height: 100%;
+            display: flex;
+            align-items: center;
+            
+        }
+        .logo img{
+            height: 80%;
+            margin: 10px;
+        }
+        .logo h1{
+            margin-left: 20px;
+            font-family: sans-serif;
+        }
+        .menu{
+            font-size: 22px;
+            margin-right: 40px;
+            font-family: sans-serif;
+            border: 3px solid black;
+            padding: 9px 14px;
+            border-radius: 30px;
+            cursor: pointer;
+            text-decoration: none;
+            color: black;
+        }
+        .menu:hover{
+            background-color: black;
+            color: white;
+        }
+        .line{
+            width:100vw;
+            background-color: rgb(255, 166, 0);
+            height: 40px;
+            position: relative;
+            overflow: hidden;
+
+
+        }
+        .line h3{
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            /* background-color: red; */
+            width:440px;
+            font-size: 22px;
+            animation: slide 10s linear infinite;
+            position: absolute;
+        }
+        @keyframes slide{
+            0%{
+                right: -440px;
+            }
+            100%{
+                right:100%;
+            }
+        }
+        .wel{
+            width: 100vw;
+            display: flex;
+            background-color: white;
+            padding-top: 30px;
+        }
+        .wel h1{
+            font-family: sans-serif;
+            padding-left: 55px;
+        }
+        .engine{
+            width:100%;
+            display: flex;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            background-color: white;
+            padding-left: 50px;
+
+        }
+        .engine a{
+            border:1.5px solid black;
+            
+            border-radius: 24px;
+            text-decoration: none;
+            color:black;
+            font-family: sans-serif;
+            font-size: 21px;
+            margin: 7px;
+            padding: 9px 14px ;
+            
+        }
+        #or{
+            background-color: rgb(255, 123, 0);
+            color: white;
+            
+        }
+        .alls{
+            display: flex;
+            width:92%;
+            background-color: rgb(252, 252, 252);
+            flex-direction: column;
+            margin: 7px auto;
+            padding: 45px;
+            border-radius: 11px;
+            box-shadow: 0 0 15px 0.1px rgba(143, 143, 143, 0.815);
+            font-family: sans-serif;
+            font-size: 15px;
+            margin-bottom: 30px;
+            margin-top: 30px;
+            
+            
+            
+        }
+        .sec{
+            display: flex;
+            align-items: center;
+            width: 100%;
+            border: 2px solid black;
+            
+        }
+        .p{
+            width: 60%;
+            font-size: 30px;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            border-right: 2px solid black;
+            padding: 8px;
+        }
+        .p1{
+            width: 40%;
+            font-size: 30px;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            border-right: 2px solid black;
+            padding: 8px;
+        }
+        .sect2{
+            padding-right: 60px;
+        }
+        .alls p{
+            font-size: 21px;
+            color:rgb(78, 78, 78)
+        }
+        .alls input{
+            width:100%;
+            border:none;
+            /* border: 1px solid rgb(172, 172, 172); */
+            outline: none;
+            padding: 10px;
+            /* border-bottom: 2px solid black; */
+            font-size: 18px;
+            border-radius: 8px;
+            margin-top: 6px;
+            margin-bottom: 3px;
+            box-shadow: 0 0 2px 0.4px rgba(128, 128, 128, 0.473);
+            
+        }
+        #mwid{
+            width:300px;
+        }
+
+        .consult{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width:100%;
+            flex-direction: column;
+            font-weight: bolder;
+            font-size: 21px;
+            color: rgb(15, 15, 15);
+            margin-top: 16px;
+            margin-bottom: 16px;
+        }
+        #sub{
+            width:140px;
+            margin: 20px auto;
+            /* border: none; */
+            outline: none;
+            cursor: pointer;
+            padding: 9px;
+            border-bottom: none;
+            /* border:2px solid orange; */
+            /* background-color: rgb(255, 145, 0); */
+            background-image: linear-gradient(to right,rgb(255, 187, 1) 3%,rgb(235, 106, 0));
+            color: white;
+            border-radius: 6px;
+            transition: all;
+            transition-duration: 0.4s;
+        }
+        #sub:hover{
+            background-color: rgb(255, 103, 1);
+            transform: scale(1.04);
+        }
+        
+        #clear{
+            margin-top: 35px;
+        }
+        .attr{
+            width:100%;
+            height: 2px;
+            background-image: linear-gradient(to right,rgb(255, 187, 1) 3%,rgb(235, 106, 0),transparent);
+            border-radius: 0.5px;
+            margin-top: 4px;
+        }
+        #black{
+            color: black;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="navbar">
+        <div class="logo">
+            <img src="/images/IMG_4847-1024x576.jpg" alt="">
+            <h1>Uttar Pradesh Transport</h1>
+        </div>
+        <!-- <div class="menu">Logout</div> -->
+        <a href="/user/logout" class="menu">Logout</a>
+       
+    </div>
+
+   
+
+    <div class="line">
+        <h3>Ministry of Road Transport and Highways</h3>
+    </div>
+    <div class="wel">
+        <h1>Welcome <%=user.name%></h1>
+    </div>
+    <hr>
+    <div class="engine">
+        <div class="sect">
+            <a href="" >Home</a>
+            <a href=""id="or">RC</a>
+            <a href="">Notice</a>
+        </div>
+        
+        
+    </div>
+     <!-- VNo:String,
+    name:String,
+    Address:String,
+    date:String,
+    VType:String,
+    VManu:String,
+    Vmodel:String,
+    HP:String,
+    Ono:Number, -->
+    
+    <form action="/user/apply_Rc" class="alls" method="post">
+         <h1>Application Form for Registring of a New vehicle</h1>
+         <h1>of a New vehicle</h1>
+         <div class="attr"></div>
+        <p id="clear">The Registring Authority,</p>
+        <input id="mwid" type="text" placeholder="Nearby Registration Authority" required name="NAddress">
+        <p>Subject: Registration of New Vehicle,</p>
+        <p>Dear Authority,</p>
+        <p>With reference to vehicle no <input  type="text" placeholder="Vehicle No" name="VNo" required> , I <input type="text" placeholder="Your Name"  value="<%=user.name%>" name="name" required> R/O <input type="text" name="Address" id="mwid" placeholder="Address" required> want to register my vehicle as per Goverment rules & reguations.</p>
+        <p>My Vehhicle's registration Date is <input type="date" required name="date">. My vehicle is <input type="text" placeholder="Vehicle type" name="VType" required> manufactured by <input type="text" name="VManu" placeholder="manufacturer" required> & model is <input type="text" name="Vmodel" placeholder="Model" required>. Hypothecation(H.P.) <input type="text" placeholder="Y/N" name="HP" required> & ownership No. is <input type="number" name="Ono" id="" required></p>
+        <div class="consult">I hereby certify that the above information given are true and correct as to the best of my knowledge
+            <p id="black">Thanking you</p>
+        </div>
+        <p>Your's Sincerely,</p>
+        <input type="text" name="" id="" value="<%=user.name%>" required placeholder="Your Name">
+        <input type="submit" value="Apply" id="sub">
+    </form>
+     
+
+    <script>
+      
+
+    </script>
+</body>
+</html>
